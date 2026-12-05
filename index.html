@@ -1,7 +1,302 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Just Foods LLC | Catering & Private Chef Services</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f8f8f8;
+color:#333;
+}
+
+header{
+background:#111;
+color:white;
+padding:80px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+header p{
+font-size:1.2rem;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 30px;
+background:#c49b63;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+section{
+padding:60px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+font-size:2rem;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.quote-form{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+label{
+display:block;
+margin-top:15px;
+font-weight:bold;
+}
+
+input,
+select,
+textarea{
+width:100%;
+padding:12px;
+margin-top:5px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.checkbox-group{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:10px;
+margin-top:10px;
+}
+
+.checkbox-group label{
+font-weight:normal;
+}
+
+button{
+background:#c49b63;
+color:white;
+border:none;
+padding:15px;
+width:100%;
+margin-top:25px;
+font-size:18px;
+cursor:pointer;
+border-radius:5px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+</style>
+
+</head>
 <body>
-<h1>JUST FOODS LLC</h1>
-<p>Hello World!</p>
+
+<header>
+<h1>Just Foods LLC</h1>
+<p>
+Premium Catering, Private Chef Services, Corporate Events,
+Weddings, Graduations, and Custom Menus Throughout Wisconsin.
+</p>
+
+<a href="#quote" class="btn">
+Request A Quote
+</a>
+</header>
+
+<section>
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Wedding Catering</h3>
+<p>
+Elegant menus tailored to your special day.
+</p>
+</div>
+
+<div class="card">
+<h3>Corporate Events</h3>
+<p>
+Professional catering for meetings and company functions.
+</p>
+</div>
+
+<div class="card">
+<h3>Private Chef Events</h3>
+<p>
+Luxury dining experiences for your guests.
+</p>
+</div>
+
+<div class="card">
+<h3>Holiday Parties</h3>
+<p>
+Custom seasonal menus and full-service catering.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="quote">
+
+<h2>Request Your Quote</h2>
+
+<form
+class="quote-form"
+action="https://formspree.io/f/REPLACE-WITH-YOUR-ID"
+method="POST">
+
+<label>Full Name</label>
+<input type="text" name="Name" required>
+
+<label>Email</label>
+<input type="email" name="Email" required>
+
+<label>Phone Number</label>
+<input type="tel" name="Phone">
+
+<label>Event Type</label>
+<select name="Event Type">
+<option>Wedding</option>
+<option>Corporate Event</option>
+<option>Birthday Party</option>
+<option>Private Chef Experience</option>
+<option>Graduation Party</option>
+<option>Holiday Party</option>
+<option>Other</option>
+</select>
+
+<label>Event Date</label>
+<input type="date" name="Event Date">
+
+<label>Guest Count</label>
+<input type="number" name="Guest Count">
+
+<label>Location</label>
+<input type="text" name="Location">
+
+<label>Budget</label>
+<select name="Budget">
+<option>Under $500</option>
+<option>$500 - $1,000</option>
+<option>$1,000 - $2,500</option>
+<option>$2,500 - $5,000</option>
+<option>$5,000+</option>
+</select>
+
+<h3 style="margin-top:30px;">Appetizers</h3>
+
+<div class="checkbox-group">
+
+<label><input type="checkbox" name="Dish" value="Wisconsin Cheese Board"> Wisconsin Cheese Board</label>
+
+<label><input type="checkbox" name="Dish" value="Duck Confit Croquettes"> Duck Confit Croquettes</label>
+
+<label><input type="checkbox" name="Dish" value="Bruschetta"> Bruschetta</label>
+
+<label><input type="checkbox" name="Dish" value="Stuffed Mushrooms"> Stuffed Mushrooms</label>
+
+</div>
+
+<h3 style="margin-top:30px;">Entrees</h3>
+
+<div class="checkbox-group">
+
+<label><input type="checkbox" name="Dish" value="Prime Rib"> Prime Rib</label>
+
+<label><input type="checkbox" name="Dish" value="Braised Short Rib"> Braised Short Rib</label>
+
+<label><input type="checkbox" name="Dish" value="Herb Roasted Chicken"> Herb Roasted Chicken</label>
+
+<label><input type="checkbox" name="Dish" value="Bourbon Salmon"> Bourbon Salmon</label>
+
+</div>
+
+<h3 style="margin-top:30px;">Sides</h3>
+
+<div class="checkbox-group">
+
+<label><input type="checkbox" name="Dish" value="Garlic Parmesan Potatoes"> Garlic Parmesan Potatoes</label>
+
+<label><input type="checkbox" name="Dish" value="Wild Rice Pilaf"> Wild Rice Pilaf</label>
+
+<label><input type="checkbox" name="Dish" value="Mac and Cheese"> Mac & Cheese</label>
+
+<label><input type="checkbox" name="Dish" value="Seasonal Vegetables"> Seasonal Vegetables</label>
+
+</div>
+
+<label>Special Requests</label>
+
+<textarea
+name="Special Requests"
+rows="6"
+placeholder="Tell us about allergies, dietary restrictions, custom menu ideas, bartending requests, staffing needs, or anything else."></textarea>
+
+<button type="submit">
+Request Quote
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<h3>Just Foods LLC</h3>
+
+<p>
+Professional Catering & Private Chef Services
+</p>
+
+<p>
+Email: JustFoodsA.M@outlook.com
+</p>
+
+</footer>
+
 </body>
 </html>
