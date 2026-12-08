@@ -6,23 +6,15 @@
 <title>Just Foods LLC</title>
 
 <style>
-:root{
-    --purple:#24123b;
-    --gold:#d4af37;
-    --bronze:#cd7f32;
-    --dark:#0c0c0c;
-    --light:#f5f5f5;
-}
-
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:'Segoe UI',sans-serif;
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
 }
 
 body{
-    background:#111;
+    background:#0d0d0d;
     color:white;
     line-height:1.6;
 }
@@ -31,7 +23,7 @@ body{
     min-height:100vh;
     background:
         linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
-        url('your-photo.jpg');
+        url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600');
     background-size:cover;
     background-position:center;
     display:flex;
@@ -42,74 +34,97 @@ body{
 }
 
 .hero-content{
-    max-width:1000px;
+    max-width:900px;
 }
 
-.logo{
-    font-size:5rem;
-    font-weight:900;
-    color:white;
+.hero h1{
+    font-size:4rem;
+    color:#d4af37;
+    margin-bottom:10px;
 }
 
-.logo span{
-    color:var(--gold);
-}
-
-.tagline{
+.hero h2{
     font-size:2rem;
-    margin:20px 0;
-    color:var(--light);
+    margin-bottom:25px;
+    font-weight:300;
 }
 
-.subtext{
+.status{
+    display:inline-block;
+    padding:10px 20px;
+    background:#d4af37;
+    color:black;
+    font-weight:bold;
+    border-radius:50px;
+    margin-bottom:30px;
+}
+
+.hero p{
     font-size:1.2rem;
-    max-width:850px;
+    max-width:800px;
     margin:auto;
 }
 
-.btn{
-    display:inline-block;
-    margin-top:30px;
-    padding:15px 35px;
-    background:linear-gradient(90deg,var(--gold),var(--bronze));
-    color:black;
-    text-decoration:none;
-    font-weight:bold;
-    border-radius:10px;
-}
-
 section{
-    padding:100px 10%;
+    padding:80px 10%;
 }
 
 .section-title{
-    font-size:3rem;
-    color:var(--gold);
     text-align:center;
+    font-size:2.5rem;
+    color:#d4af37;
     margin-bottom:50px;
 }
 
-.card-grid{
+.services{
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:25px;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
 }
 
 .card{
-    background:rgba(255,255,255,.06);
-    backdrop-filter:blur(8px);
-    border:1px solid rgba(255,255,255,.12);
+    background:#1a1a1a;
     padding:30px;
     border-radius:15px;
+    border:1px solid #333;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:#d4af37;
 }
 
 .card h3{
-    color:var(--gold);
+    color:#d4af37;
     margin-bottom:15px;
 }
 
-.vision{
-    background:linear-gradient(135deg,var(--purple),#110d1f);
+.about{
+    background:#131313;
+    text-align:center;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+.future{
+    background:#111;
+}
+
+.future-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.future-item{
+    background:#1b1b1b;
+    padding:25px;
+    border-radius:12px;
     text-align:center;
 }
 
@@ -117,161 +132,191 @@ section{
     text-align:center;
 }
 
+.email-button{
+    display:inline-block;
+    margin-top:20px;
+    background:#d4af37;
+    color:black;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+}
+
 footer{
-    background:black;
-    padding:30px;
     text-align:center;
-    color:#999;
+    padding:30px;
+    border-top:1px solid #333;
+    color:#888;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.hero h2{
+    font-size:1.4rem;
+}
+
+.section-title{
+    font-size:2rem;
+}
+
 }
 </style>
 </head>
 
 <body>
 
-<div class="hero">
+<section class="hero">
 <div class="hero-content">
 
-<h1 class="logo">
-JUST <span>FOODS</span> LLC
-</h1>
+<h1>JUST FOODS LLC</h1>
 
-<p class="tagline">
-Culinary Excellence. Strategic Growth.
-</p>
+<h2>Culinary Services for Wisconsin</h2>
 
-<p class="subtext">
-A culinary services company focused on catering,
-private chef experiences, menu development,
-restaurant support, hospitality consulting,
-and future collaborative culinary ventures
-throughout Wisconsin.
-</p>
-
-<a href="#contact" class="btn">
-CONTACT US
-</a>
-
-</div>
+<div class="status">
+Website Under Development
 </div>
 
-<section>
-<h2 class="section-title">
-Website Enhancement Underway
-</h2>
-
-<p style="max-width:900px;margin:auto;text-align:center;">
-We're actively expanding our digital platform to better showcase
-our services, portfolio, culinary projects, and future opportunities.
-Explore our growing range of professional culinary solutions below.
+<p>
+Building a modern culinary services platform focused on catering,
+private chef experiences, menu development, restaurant support,
+event collaboration, and culinary consulting throughout Wisconsin.
 </p>
+
+</div>
 </section>
 
 <section>
-<h2 class="section-title">
-Core Services
-</h2>
 
-<div class="card-grid">
+<h2 class="section-title">What We Do</h2>
+
+<div class="services">
 
 <div class="card">
 <h3>Catering Services</h3>
 <p>
-Customized culinary services for weddings,
-corporate functions, private events,
-celebrations and specialty gatherings.
+Customized culinary solutions for weddings, corporate events,
+private gatherings, celebrations, holidays, graduations,
+and special occasions.
 </p>
 </div>
 
 <div class="card">
 <h3>Private Chef Experiences</h3>
 <p>
-Personalized chef-driven dining experiences
-designed around your vision and guests.
+Personalized dining experiences created around client goals,
+special events, and unique culinary visions.
 </p>
 </div>
 
 <div class="card">
 <h3>Menu Engineering</h3>
 <p>
-Menu development, recipe creation,
-food costing, profitability analysis,
-and culinary consulting.
+Menu development, recipe creation, food costing,
+profitability analysis, and culinary consulting.
 </p>
 </div>
 
 <div class="card">
 <h3>Restaurant Support</h3>
 <p>
-Operational guidance, kitchen development,
-workflow optimization and culinary strategy.
+Operational guidance, kitchen organization,
+workflow improvement, culinary strategy,
+and business support services.
 </p>
 </div>
 
 </div>
 </section>
 
-<section class="vision">
-<h2 class="section-title">
-Our Vision
-</h2>
+<section class="about">
 
-<p style="max-width:1000px;margin:auto;">
-Just Foods LLC is building a comprehensive culinary platform designed
-to connect exceptional food, hospitality, consulting,
-and operational support under one brand.
-
-Our long-term vision includes expanded culinary services,
-strategic partnerships, hospitality collaborations,
-professional staffing opportunities,
-and a network of professionals dedicated to delivering
-memorable experiences throughout Wisconsin.
-</p>
-</section>
-
-<section>
-<h2 class="section-title">
-Gallery Coming Soon
-</h2>
-
-<div class="card-grid">
-
-<div class="card">
-<h3>Catering Events</h3>
-</div>
-
-<div class="card">
-<h3>Private Chef Experiences</h3>
-</div>
-
-<div class="card">
-<h3>Culinary Projects</h3>
-</div>
-
-<div class="card">
-<h3>Featured Work</h3>
-</div>
-
-</div>
-</section>
-
-<section>
-<h2 class="section-title">
-Service Area
-</h2>
-
-<p style="text-align:center;">
-Serving Southeastern Wisconsin and surrounding communities
-including Waukesha, Milwaukee, Madison,
-Racine, Kenosha and beyond.
-</p>
-</section>
-
-<section id="contact" class="contact">
-
-<h2 class="section-title">
-Contact Just Foods LLC
-</h2>
+<h2 class="section-title">About Just Foods</h2>
 
 <p>
-For inquiries regarding catering, private chef services,
-menu development, restaurant support
+Just Foods LLC was created with a long-term vision of providing
+professional culinary solutions beyond traditional catering.
+By combining culinary creativity, hospitality, consulting,
+and operational knowledge, our goal is to help clients,
+businesses, and event partners bring successful food-focused
+experiences to life.
+</p>
+
+</section>
+
+<section class="future">
+
+<h2 class="section-title">Coming Soon</h2>
+
+<div class="future-grid">
+
+<div class="future-item">
+Professional Food Gallery
+</div>
+
+<div class="future-item">
+Event Portfolio
+</div>
+
+<div class="future-item">
+Client Consultation Forms
+</div>
+
+<div class="future-item">
+Online Service Requests
+</div>
+
+<div class="future-item">
+Featured Projects
+</div>
+
+<div class="future-item">
+Expanded Culinary Resources
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Wisconsin Service Area</h2>
+
+<p style="text-align:center; max-width:900px; margin:auto;">
+Serving Southeastern Wisconsin and surrounding communities
+with future plans for broader regional culinary services
+and event support.
+</p>
+
+</section>
+
+<section class="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<p>
+For future services, collaborations, consultations,
+and project inquiries:
+</p>
+
+<a class="email-button"
+href="mailto:justfoodsa.m@outlook.com">
+justfoodsa.m@outlook.com
+</a>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Just Foods LLC • All Rights Reserved
+</p>
+
+</footer>
+
+</body>
+</html>
