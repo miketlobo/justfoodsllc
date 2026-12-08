@@ -1,356 +1,222 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Just Foods LLC | Luxury Catering</title>
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">JUST FOODS LLC</div>
+
+        <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#favorites">Wisconsin Favorites</a>
+            <a href="#quote">Quote Request</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero-content">
+
+        <span class="hero-label">
+            Wisconsin Culinary & Hospitality Solutions
+        </span>
+
+        <h1>
+            Culinary Experiences.<br>
+            Event Execution.<br>
+            Business Growth.
+        </h1>
+
+        <p>
+            From wedding catering and private chef dinners to menu engineering,
+            restaurant consulting, and event support, Just Foods LLC helps
+            clients create unforgettable hospitality experiences.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#quote" class="btn-primary">
+                Request A Quote
+            </a>
+
+            <a href="#services" class="btn-secondary">
+                Explore Services
+            </a>
+        </div>
+
+        <div class="hero-stats">
+
+            <div class="stat">
+                <h3>Catering</h3>
+                <span>Events & Gatherings</span>
+            </div>
+
+            <div class="stat">
+                <h3>Private Chef</h3>
+                <span>Custom Experiences</span>
+            </div>
+
+            <div class="stat">
+                <h3>Consulting</h3>
+                <span>Menu Engineering</span>
+            </div>
+
+        </div>
+
+    </div>
+</section>
 
 <style>
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Segoe UI',sans-serif;
-}
-
-body{
-background:#f4f4f4;
-color:#333;
-line-height:1.6;
-}
-
-header{
-background:
-linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
-url('https://images.unsplash.com/photo-1555244162-803834f70033');
-background-size:cover;
-background-position:center;
-height:100vh;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-padding:20px;
-color:white;
-}
-
 .hero{
-max-width:900px;
+    position:relative;
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.60),
+    rgba(0,0,0,.75)),
+    url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=80');
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:25px 7%;
+}
+
+.logo{
+    letter-spacing:3px;
+    font-weight:800;
+    color:#d4af37;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.hero-content{
+    max-width:900px;
+
+    padding:120px 7%;
+}
+
+.hero-label{
+    display:inline-block;
+
+    margin-bottom:25px;
+
+    background:#d4af37;
+
+    color:black;
+
+    padding:10px 18px;
+
+    border-radius:50px;
+
+    font-weight:700;
 }
 
 .hero h1{
-font-size:5rem;
-margin-bottom:20px;
+    font-size:5rem;
+    line-height:1.05;
+    margin-bottom:25px;
 }
 
 .hero p{
-font-size:1.5rem;
-margin-bottom:30px;
+    max-width:750px;
+    font-size:1.3rem;
+    color:#e0e0e0;
+    margin-bottom:40px;
 }
 
-.btn{
-display:inline-block;
-padding:18px 40px;
-background:#caa15b;
-color:white;
-text-decoration:none;
-border-radius:8px;
-font-size:20px;
-font-weight:bold;
-transition:.3s;
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    margin-bottom:70px;
 }
 
-.btn:hover{
-background:#b68d46;
-transform:scale(1.05);
+.btn-primary{
+    background:#d4af37;
+    color:black;
+
+    padding:18px 35px;
+
+    text-decoration:none;
+
+    font-weight:800;
+
+    border-radius:8px;
 }
 
-section{
-padding:80px 10%;
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+
+    padding:18px 35px;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    border-radius:8px;
 }
 
-h2{
-text-align:center;
-font-size:3rem;
-margin-bottom:40px;
-color:#111;
+.hero-stats{
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
 }
 
-.about{
-text-align:center;
-max-width:900px;
-margin:auto;
-font-size:1.1rem;
+.stat{
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    padding:25px;
+
+    border-radius:12px;
+
+    min-width:200px;
 }
 
-.services{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:30px;
+.stat h3{
+    color:#d4af37;
+    margin-bottom:8px;
+    font-size:1.4rem;
 }
 
-.card{
-background:white;
-padding:30px;
-border-radius:12px;
-box-shadow:0 5px 15px rgba(0,0,0,.08);
+.stat span{
+    color:#ddd;
 }
 
-.card h3{
-margin-bottom:15px;
-}
-
-.gallery{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-gap:20px;
-}
-
-.gallery img{
-width:100%;
-height:300px;
-object-fit:cover;
-border-radius:12px;
-}
-
-.testimonials{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-gap:25px;
-}
-
-.testimonial{
-background:white;
-padding:25px;
-border-radius:12px;
-box-shadow:0 5px 15px rgba(0,0,0,.08);
-}
-
-.quote-form{
-background:white;
-padding:40px;
-border-radius:12px;
-max-width:900px;
-margin:auto;
-box-shadow:0 5px 20px rgba(0,0,0,.1);
-}
-
-.quote-form input,
-.quote-form select,
-.quote-form textarea{
-width:100%;
-padding:14px;
-margin-bottom:15px;
-border:1px solid #ddd;
-border-radius:6px;
-}
-
-.quote-form button{
-width:100%;
-padding:18px;
-background:#caa15b;
-border:none;
-color:white;
-font-size:18px;
-cursor:pointer;
-border-radius:6px;
-}
-
-footer{
-background:#111;
-color:white;
-text-align:center;
-padding:50px 20px;
-}
-
-@media(max-width:768px){
+@media(max-width:900px){
 
 .hero h1{
 font-size:3rem;
 }
 
-.hero p{
-font-size:1.1rem;
+.nav-links{
+display:none;
+}
+
+.hero-buttons{
+flex-direction:column;
 }
 
 }
 
 </style>
-</head>
-
-<body>
-
-<header>
-
-<div class="hero">
-
-<h1>Just Foods LLC</h1>
-
-<p>
-Premium Catering • Weddings • Corporate Events • Private Chef Experiences
-</p>
-
-<a href="#quote" class="btn">
-Request Your Quote
-</a>
-
-</div>
-
-</header>
-
-<section>
-
-<h2>About Us</h2>
-
-<div class="about">
-
-<p>
-Just Foods LLC delivers elevated catering experiences throughout Wisconsin.
-From elegant weddings and corporate events to private chef dinners and custom celebrations,
-our mission is simple: exceptional food, professional service, and unforgettable experiences.
-</p>
-
-</div>
-
-</section>
-
-<section>
-
-<h2>Our Services</h2>
-
-<div class="services">
-
-<div class="card">
-<h3>Wedding Catering</h3>
-<p>Luxury menus designed around your special day.</p>
-</div>
-
-<div class="card">
-<h3>Corporate Events</h3>
-<p>Professional catering for meetings, conferences and company gatherings.</p>
-</div>
-
-<div class="card">
-<h3>Private Chef Events</h3>
-<p>Restaurant-quality dining brought directly to your location.</p>
-</div>
-
-<div class="card">
-<h3>Holiday Parties</h3>
-<p>Memorable seasonal menus and full-service catering.</p>
-</div>
-
-</div>
-
-</section>
-
-<section>
-
-<h2>Featured Events</h2>
-
-<div class="gallery">
-
-<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0">
-
-<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1">
-
-<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
-
-<img src="https://images.unsplash.com/photo-1547592180-85f173990554">
-
-<img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17">
-
-<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
-
-</div>
-
-</section>
-
-<section>
-
-<h2>Client Reviews</h2>
-
-<div class="testimonials">
-
-<div class="testimonial">
-★★★★★
-<br><br>
-Professional service, incredible food and great communication.
-</div>
-
-<div class="testimonial">
-★★★★★
-<br><br>
-The highlight of our event. Guests couldn't stop talking about the food.
-</div>
-
-<div class="testimonial">
-★★★★★
-<br><br>
-Outstanding catering experience from start to finish.
-</div>
-
-</div>
-
-</section>
-
-<section id="quote">
-
-<h2>Request A Quote</h2>
-
-<form class="quote-form">
-
-<input type="text" placeholder="Full Name" required>
-
-<input type="email" placeholder="Email Address" required>
-
-<input type="tel" placeholder="Phone Number">
-
-<select>
-<option>Wedding</option>
-<option>Corporate Event</option>
-<option>Private Chef Experience</option>
-<option>Graduation Party</option>
-<option>Holiday Party</option>
-<option>Birthday Celebration</option>
-</select>
-
-<input type="date">
-
-<input type="number" placeholder="Guest Count">
-
-<input type="text" placeholder="Event Location">
-
-<select>
-<option>Budget Under $500</option>
-<option>$500-$1,000</option>
-<option>$1,000-$2,500</option>
-<option>$2,500-$5,000</option>
-<option>$5,000+</option>
-</select>
-
-<textarea rows="6" placeholder="Tell us about your event, menu ideas, dietary restrictions or special requests."></textarea>
-
-<button type="submit">
-Request Quote
-</button>
-
-</form>
-
-</section>
-
-<footer>
-
-<h3>Just Foods LLC</h3>
-
-<p>Premium Catering & Private Chef Services</p>
-
-<p>JustFoodsA.M@outlook.com</p>
-
-<p>Serving Wisconsin</p>
-
-</footer>
-
-</body>
-</html>
