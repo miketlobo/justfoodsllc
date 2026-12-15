@@ -1,322 +1,1151 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Just Foods LLC</title>
+
+<title>JUST FOODS LLC | Catering • Private Dining • Culinary Consulting</title>
+
+<meta name="description"
+content="Chef-driven catering, private dining experiences, corporate events, banquets, weddings, menu development, and culinary consulting throughout Wisconsin.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
 
 <style>
+
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Segoe UI',sans-serif;
 }
 
 body{
-    background:#0d0d0d;
-    color:white;
-    line-height:1.6;
+background:#0b0b0b;
+color:white;
+overflow-x:hidden;
 }
 
+/* =====================================
+NAVIGATION
+===================================== */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.90);
+backdrop-filter:blur(10px);
+z-index:9999;
+border-bottom:1px solid rgba(212,175,55,.3);
+}
+
+.logo{
+font-size:1.6rem;
+font-weight:700;
+color:#d4af37;
+letter-spacing:1px;
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+align-items:center;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#d4af37;
+}
+
+.quote-btn{
+background:#d4af37;
+color:black!important;
+padding:12px 24px;
+border-radius:50px;
+font-weight:700;
+}
+
+/* =====================================
+HERO
+===================================== */
+
 .hero{
-    min-height:100vh;
-    background:
-        linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
-        url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600');
-    background-size:cover;
-    background-position:center;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding:40px;
+height:100vh;
+position:relative;
+overflow:hidden;
+}
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+background-size:cover;
+background-position:center;
+opacity:0;
+animation:fade 18s infinite;
+}
+
+.slide:nth-child(1){
+background-image:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('images/2024-03-05 20.07.47.jpg');
+animation-delay:0s;
+}
+
+.slide:nth-child(2){
+background-image:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('images/20260514_141237.jpg');
+animation-delay:6s;
+}
+
+.slide:nth-child(3){
+background-image:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('images/20260729_185102.jpg');
+animation-delay:12s;
+}
+
+@keyframes fade{
+
+0%{
+opacity:0;
+}
+
+5%{
+opacity:1;
+}
+
+30%{
+opacity:1;
+}
+
+35%{
+opacity:0;
+}
+
+100%{
+opacity:0;
+}
+
 }
 
 .hero-content{
-    max-width:900px;
+position:relative;
+z-index:2;
+height:100%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+max-width:1000px;
+margin:auto;
 }
 
 .hero h1{
-    font-size:4rem;
-    color:#d4af37;
-    margin-bottom:10px;
+font-size:4rem;
+color:#d4af37;
+margin-bottom:15px;
 }
 
 .hero h2{
-    font-size:2rem;
-    margin-bottom:25px;
-    font-weight:300;
-}
-
-.status{
-    display:inline-block;
-    padding:10px 20px;
-    background:#d4af37;
-    color:black;
-    font-weight:bold;
-    border-radius:50px;
-    margin-bottom:30px;
+font-size:2rem;
+font-weight:300;
+margin-bottom:30px;
 }
 
 .hero p{
-    font-size:1.2rem;
-    max-width:800px;
-    margin:auto;
+font-size:1.2rem;
+max-width:850px;
+line-height:1.8;
+margin-bottom:40px;
 }
 
+.hero-buttons{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.primary-btn{
+
+background:#d4af37;
+color:black;
+text-decoration:none;
+padding:18px 35px;
+border-radius:50px;
+font-weight:700;
+font-size:1rem;
+}
+
+.secondary-btn{
+
+border:2px solid #d4af37;
+color:#d4af37;
+text-decoration:none;
+padding:18px 35px;
+border-radius:50px;
+font-weight:700;
+}
+
+/* =====================================
+GENERAL SECTION
+===================================== */
+
 section{
-    padding:80px 10%;
+padding:100px 10%;
 }
 
 .section-title{
-    text-align:center;
-    font-size:2.5rem;
-    color:#d4af37;
-    margin-bottom:50px;
+text-align:center;
+font-size:2.8rem;
+color:#d4af37;
+margin-bottom:60px;
 }
 
-.services{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:30px;
-}
-
-.card{
-    background:#1a1a1a;
-    padding:30px;
-    border-radius:15px;
-    border:1px solid #333;
-    transition:.3s;
-}
-
-.card:hover{
-    transform:translateY(-5px);
-    border-color:#d4af37;
-}
-
-.card h3{
-    color:#d4af37;
-    margin-bottom:15px;
-}
+/* =====================================
+ABOUT
+===================================== */
 
 .about{
-    background:#131313;
-    text-align:center;
+background:#111;
 }
 
-.about p{
-    max-width:900px;
-    margin:auto;
-    font-size:1.1rem;
+.about-content{
+max-width:1000px;
+margin:auto;
+text-align:center;
 }
 
-.future{
-    background:#111;
+.about-content p{
+font-size:1.15rem;
+line-height:1.9;
+color:#ddd;
 }
 
-.future-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:20px;
+/* =====================================
+SERVICES
+===================================== */
+
+.services-grid{
+
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
 }
 
-.future-item{
-    background:#1b1b1b;
-    padding:25px;
-    border-radius:12px;
-    text-align:center;
+.service-card{
+
+background:#161616;
+padding:35px;
+border-radius:20px;
+border:1px solid #333;
+transition:.3s;
 }
 
-.contact{
-    text-align:center;
+.service-card:hover{
+transform:translateY(-8px);
+border-color:#d4af37;
 }
 
-.email-button{
-    display:inline-block;
-    margin-top:20px;
-    background:#d4af37;
-    color:black;
-    padding:15px 30px;
-    text-decoration:none;
-    border-radius:50px;
-    font-weight:bold;
+.service-card h3{
+color:#d4af37;
+margin-bottom:15px;
 }
 
-footer{
-    text-align:center;
-    padding:30px;
-    border-top:1px solid #333;
-    color:#888;
+/* =====================================
+EXPERIENCE
+===================================== */
+
+.experience{
+background:#0f0f0f;
+text-align:center;
 }
 
-@media(max-width:768px){
+.stats{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+margin-top:50px;
+}
+
+.stat{
+background:#171717;
+padding:35px;
+border-radius:15px;
+}
+
+.stat h3{
+font-size:3rem;
+color:#d4af37;
+margin-bottom:10px;
+}
+
+/* =====================================
+RESPONSIVE
+===================================== */
+
+@media(max-width:900px){
 
 .hero h1{
-    font-size:2.5rem;
+font-size:2.7rem;
 }
 
 .hero h2{
-    font-size:1.4rem;
+font-size:1.4rem;
+}
+
+.nav-links{
+display:none;
 }
 
 .section-title{
-    font-size:2rem;
+font-size:2rem;
 }
 
 }
+
 </style>
+
 </head>
 
 <body>
 
-<section class="hero">
-<div class="hero-content">
+<nav>
 
-<h1>JUST FOODS LLC</h1>
-
-<h2>Culinary Services for Wisconsin</h2>
-
-<div class="status">
-Website Under Development
+<div class="logo">
+JUST FOODS LLC
 </div>
 
-<p>
-Building a modern culinary services platform focused on catering,
-private chef experiences, menu development, restaurant support,
-event collaboration, and culinary consulting throughout Wisconsin.
-</p>
+<div class="nav-links">
 
-</div>
-</section>
+<a href="#about">About</a>
 
-<section>
+<a href="#services">Services</a>
 
-<h2 class="section-title">What We Do</h2>
+<a href="#gallery">Gallery</a>
 
-<div class="services">
+<a href="#quote">Book a Quote</a>
 
-<div class="card">
-<h3>Catering Services</h3>
-<p>
-Customized culinary solutions for weddings, corporate events,
-private gatherings, celebrations, holidays, graduations,
-and special occasions.
-</p>
-</div>
-
-<div class="card">
-<h3>Private Chef Experiences</h3>
-<p>
-Personalized dining experiences created around client goals,
-special events, and unique culinary visions.
-</p>
-</div>
-
-<div class="card">
-<h3>Menu Engineering</h3>
-<p>
-Menu development, recipe creation, food costing,
-profitability analysis, and culinary consulting.
-</p>
-</div>
-
-<div class="card">
-<h3>Restaurant Support</h3>
-<p>
-Operational guidance, kitchen organization,
-workflow improvement, culinary strategy,
-and business support services.
-</p>
-</div>
-
-</div>
-</section>
-
-<section class="about">
-
-<h2 class="section-title">About Just Foods</h2>
-
-<p>
-Just Foods LLC was created with a long-term vision of providing
-professional culinary solutions beyond traditional catering.
-By combining culinary creativity, hospitality, consulting,
-and operational knowledge, our goal is to help clients,
-businesses, and event partners bring successful food-focused
-experiences to life.
-</p>
-
-</section>
-
-<section class="future">
-
-<h2 class="section-title">Coming Soon</h2>
-
-<div class="future-grid">
-
-<div class="future-item">
-Professional Food Gallery
-</div>
-
-<div class="future-item">
-Event Portfolio
-</div>
-
-<div class="future-item">
-Client Consultation Forms
-</div>
-
-<div class="future-item">
-Online Service Requests
-</div>
-
-<div class="future-item">
-Featured Projects
-</div>
-
-<div class="future-item">
-Expanded Culinary Resources
-</div>
-
-</div>
-
-</section>
-
-<section>
-
-<h2 class="section-title">Wisconsin Service Area</h2>
-
-<p style="text-align:center; max-width:900px; margin:auto;">
-Serving Southeastern Wisconsin and surrounding communities
-with future plans for broader regional culinary services
-and event support.
-</p>
-
-</section>
-
-<section class="contact">
-
-<h2 class="section-title">Contact Us</h2>
-
-<p>
-For future services, collaborations, consultations,
-and project inquiries:
-</p>
-
-<a class="email-button"
-href="mailto:justfoodsa.m@outlook.com">
-justfoodsa.m@outlook.com
+<a href="#contact">
+Contact
 </a>
 
+</div>
+
+</nav>
+
+<header class="hero">
+
+<div class="slide"></div>
+<div class="slide"></div>
+<div class="slide"></div>
+
+<div class="hero-content">
+
+<h1>
+JUST FOODS LLC
+</h1>
+
+<h2>
+Chef-Driven Catering • Private Dining • Culinary Consulting
+</h2>
+
+<p>
+
+Bringing over 15 years of professional culinary experience
+to weddings, private dining experiences, corporate events,
+banquets, special gatherings, menu development, and culinary consulting
+throughout Wisconsin.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#quote" class="primary-btn">
+
+Request a Quote
+
+</a>
+
+<a href="#gallery" class="secondary-btn">
+
+View Our Work
+
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<section id="about" class="about">
+
+<h2 class="section-title">
+
+About JUST FOODS LLC
+
+</h2>
+
+<div class="about-content">
+
+<p>
+
+JUST FOODS LLC combines executive chef leadership,
+scratch cooking techniques, menu development,
+event execution, catering operations, and
+culinary consulting into one professional service.
+
+Whether planning an intimate private dinner,
+corporate gathering, banquet, wedding,
+or special celebration, our focus is creating
+memorable food experiences built around quality,
+professionalism, and personalized service.
+
+</p>
+
+</div>
+
 </section>
+
+<section id="services">
+
+<h2 class="section-title">
+
+Professional Services
+
+</h2>
+
+<div class="services-grid">
+
+<div class="service-card">
+
+<h3>Event Catering</h3>
+
+<p>
+
+Customized catering solutions for weddings,
+corporate events, holiday gatherings,
+graduations, fundraisers, and special occasions.
+
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Private Dining</h3>
+
+<p>
+
+Personalized chef experiences created
+around your guests, preferences,
+and event vision.
+
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Culinary Consulting</h3>
+
+<p>
+
+Menu development, recipe creation,
+food costing, kitchen systems,
+and operational support.
+
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Wedding & Banquet Services</h3>
+
+<p>
+
+Chef-driven dining experiences for large and
+small celebrations throughout Wisconsin.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="experience">
+
+<h2 class="section-title">
+
+Professional Experience
+
+</h2>
+
+<div class="stats">
+
+<div class="stat">
+
+<h3>15+</h3>
+
+<p>Years Culinary Experience</p>
+
+</div>
+
+<div class="stat">
+
+<h3>1000s</h3>
+
+<p>Meals Prepared</p>
+
+</div>
+
+<div class="stat">
+
+<h3>Custom</h3>
+
+<p>Menu Development</p>
+
+</div>
+
+<div class="stat">
+
+<h3>WI</h3>
+
+<p>Serving Wisconsin</p>
+
+</div>
+
+</div>
+
+</section><!-- =====================================
+FEATURED WORK
+===================================== -->
+
+<section id="gallery">
+
+<h2 class="section-title">
+
+Featured Culinary Portfolio
+
+</h2>
+
+<div class="about-content">
+
+<p>
+
+Every image below represents original culinary work produced through
+professional kitchen leadership, catering operations, private dining,
+banquet service, menu development, and chef-driven event execution.
+
+</p>
+
+</div>
+
+<br><br>
+
+<div class="gallery-grid">
+
+<div class="gallery-item">
+<img src="images/2024-03-05 20.07.47.jpg" alt="Salmon Entree">
+<div class="gallery-caption">
+<h3>Chef Crafted Seafood</h3>
+<p>Professional plated seafood presentation.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="images/20260729_185102.jpg" alt="Tomahawk Ribeye">
+<div class="gallery-caption">
+<h3>Private Dining Experiences</h3>
+<p>Premium chef-driven dining experiences.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="images/20260514_141237.jpg" alt="Charcuterie">
+<div class="gallery-caption">
+<h3>Grazing Displays</h3>
+<p>Perfect for weddings, parties and events.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="images/20251229_172317.jpg" alt="Ravioli">
+<div class="gallery-caption">
+<h3>Scratch Made Pasta</h3>
+<p>Artisan pasta with fresh ingredients.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="images/2024-06-17 19.13.07.jpg" alt="Fish Service">
+<div class="gallery-caption">
+<h3>Banquet Execution</h3>
+<p>Consistent plating and event service.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="images/2024-06-17 19.13.10.jpg" alt="Steak Service">
+<div class="gallery-caption">
+<h3>Event Production</h3>
+<p>High volume culinary execution.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="images/2025-01-12 15.58.18.jpg" alt="Dessert Display">
+<div class="gallery-caption">
+<h3>Dessert Displays</h3>
+<p>Custom desserts for special events.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="images/2025-02-06 19.44.34.jpg" alt="Cheesecake">
+<div class="gallery-caption">
+<h3>Banquet Desserts</h3>
+<p>Consistent dessert production.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="images/20260310_211743.jpg" alt="Chef Specialty">
+<div class="gallery-caption">
+<h3>Chef Specialties</h3>
+<p>Creative menu development and presentation.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="images/20260613_172926.jpg" alt="Pastry">
+<div class="gallery-caption">
+<h3>Pastry & Baking</h3>
+<p>Handcrafted pastries and baked goods.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================
+WHY CHOOSE US
+===================================== -->
+
+<section class="why-us">
+
+<h2 class="section-title">
+
+Why Choose JUST FOODS LLC
+
+</h2>
+
+<div class="services-grid">
+
+<div class="service-card">
+
+<h3>15+ Years Experience</h3>
+
+<p>
+
+Professional culinary leadership,
+menu development, event production,
+food costing, and kitchen operations.
+
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Customized Service</h3>
+
+<p>
+
+Every event is built around your goals,
+guest count, budget, and culinary vision.
+
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Scratch Cooking</h3>
+
+<p>
+
+Fresh ingredients, handcrafted preparations,
+and chef-driven menu development.
+
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Professional Execution</h3>
+
+<p>
+
+Private dinners, weddings,
+corporate functions,
+banquets and special events.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================
+FEATURED STATEMENT
+===================================== -->
+
+<section class="featured-chef">
+
+<div class="featured-wrapper">
+
+<h2>
+
+From Intimate Dinners To Large Scale Events
+
+</h2>
+
+<p>
+
+Whether serving a private dinner for a few guests or managing
+large event production, JUST FOODS LLC delivers culinary
+experiences built around professionalism, consistency,
+presentation, and hospitality.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- =====================================
+ADDITIONAL CSS
+ADD TO STYLE SECTION IN PART 1
+===================================== -->
+
+<style>
+
+.gallery-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(300px,1fr));
+
+gap:30px;
+margin-top:50px;
+
+}
+
+.gallery-item{
+
+background:#151515;
+border-radius:18px;
+overflow:hidden;
+border:1px solid #333;
+
+}
+
+.gallery-item img{
+
+width:100%;
+height:300px;
+object-fit:cover;
+display:block;
+
+}
+
+.gallery-caption{
+
+padding:25px;
+
+}
+
+.gallery-caption h3{
+
+color:#d4af37;
+margin-bottom:10px;
+
+}
+
+.why-us{
+
+background:#101010;
+
+}
+
+.featured-chef{
+
+background:
+linear-gradient(
+rgba(0,0,0,.75),
+rgba(0,0,0,.75)
+),
+
+url('images/20260514_141237.jpg');
+
+background-size:cover;
+background-position:center;
+
+}
+
+.featured-wrapper{
+
+max-width:900px;
+margin:auto;
+text-align:center;
+
+}
+
+.featured-wrapper h2{
+
+font-size:3rem;
+margin-bottom:25px;
+color:#d4af37;
+
+}
+
+.featured-wrapper p{
+
+font-size:1.2rem;
+line-height:1.9;
+
+}
+
+@media(max-width:900px){
+
+.featured-wrapper h2{
+
+font-size:2rem;
+
+}
+
+.gallery-item img{
+
+height:250px;
+
+}
+
+}
+
+</style><!-- =====================================
+QUOTE REQUEST FORM
+===================================== -->
+
+<section id="quote">
+
+<h2 class="section-title">
+
+Request a Quote
+
+</h2>
+
+<div class="quote-wrapper">
+
+<p class="quote-intro">
+
+Planning a wedding, corporate event, private dinner,
+banquet, celebration, or specialty culinary project?
+
+Complete the information below and JUST FOODS LLC will
+review your request and contact you regarding availability
+and service options.
+
+</p>
+
+<form
+action="mailto:justfoodsa.m@outlook.com"
+method="post"
+enctype="text/plain">
+
+<div class="form-grid">
+
+<input
+type="text"
+name="Full Name"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+name="Email"
+placeholder="Email Address"
+required>
+
+<input
+type="tel"
+name="Phone"
+placeholder="Phone Number">
+
+<select name="Service Type">
+
+<option value="">
+Select Service Type
+</option>
+
+<option>Catering</option>
+<option>Private Chef Experience</option>
+<option>Corporate Event</option>
+<option>Wedding</option>
+<option>Banquet</option>
+<option>Holiday Party</option>
+<option>Menu Development</option>
+<option>Culinary Consulting</option>
+<option>Other</option>
+
+</select>
+
+<input
+type="date"
+name="Event Date">
+
+<input
+type="text"
+name="Event Location"
+placeholder="Event Location">
+
+<input
+type="number"
+name="Guest Count"
+placeholder="Estimated Guest Count">
+
+<input
+type="text"
+name="Budget"
+placeholder="Estimated Budget Range">
+
+<textarea
+
+name="Event Details"
+
+rows="8"
+
+placeholder="Tell us about your event, vision, service needs, venue information, dietary needs, menu ideas, and any other important details."
+
+></textarea>
+
+<button
+type="submit"
+class="form-button">
+
+Submit Quote Request
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- =====================================
+CONTACT
+===================================== -->
+
+<section id="contact" class="contact-section">
+
+<h2 class="section-title">
+
+Contact JUST FOODS LLC
+
+</h2>
+
+<div class="contact-wrapper">
+
+<p>
+
+For event inquiries, private dining experiences,
+catering services, menu development,
+culinary consulting, and special projects:
+
+</p>
+
+<a
+href="mailto:justfoodsa.m@outlook.com"
+class="email-link">
+
+justfoodsa.m@outlook.com
+
+</a>
+
+</div>
+
+</section>
+
+<!-- =====================================
+FOOTER
+===================================== -->
 
 <footer>
 
+<h3>
+
+JUST FOODS LLC
+
+</h3>
+
 <p>
-© 2026 Just Foods LLC • All Rights Reserved
+
+Catering • Private Dining • Corporate Events • Weddings • Culinary Consulting
+
+</p>
+
+<p>
+
+Serving Wisconsin
+
+</p>
+
+<p>
+
+© 2026 JUST FOODS LLC. All Rights Reserved.
+
 </p>
 
 </footer>
 
-</body>
-</html>
+<!-- =====================================
+FINAL CSS
+ADD THIS TO YOUR MAIN STYLE SECTION
+===================================== -->
+
+<style>
+
+#quote{
+background:#101010;
+}
+
+.quote-wrapper{
+
+max-width:1000px;
+margin:auto;
+
+}
+
+.quote-intro{
+
+text-align:center;
+max-width:800px;
+margin:auto;
+line-height:1.8;
+margin-bottom:50px;
+
+}
+
+.form-grid{
+
+display:grid;
+gap:20px;
+
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea{
+
+width:100%;
+padding:18px;
+background:#1a1a1a;
+border:1px solid #333;
+border-radius:12px;
+color:white;
+font-size:1rem;
+
+}
+
+.form-grid textarea{
+
+resize:vertical;
+
+}
+
+.form-button{
+
+background:#d4af37;
+color:black;
+border:none;
+padding:20px;
+font-size:1rem;
+font-weight:700;
+border-radius:50px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.form-button:hover{
+
+background:#e6c24d;
+
+}
+
+.contact-section{
+
+background:#141414;
+text-align:center;
+
+}
+
+.contact-wrapper{
+
+max-width:800px;
+margin:auto;
+
+}
+
+.contact-wrapper p{
+
+font-size:1.15rem;
+line-height:1.8;
+margin-bottom:30px;
+
+}
+
+.email-link{
+
+display:inline-block;
+padding:18px 35px;
+background:#d4af37;
+color:black;
+text-decoration:none;
+font-weight:700;
+border-radius
