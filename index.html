@@ -1,288 +1,282 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>JUST FOODS LLC</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JUST FOODS LLC | Culinary Portfolio</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
-body{background:#0b0b0b;color:#fff;line-height:1.6}
-nav{position:sticky;top:0;background:#000;padding:15px 5%;display:flex;justify-content:space-between;z-index:999}
-.logo{color:#d4af37;font-size:1.4rem;font-weight:700}
-nav a{color:#fff;text-decoration:none;margin-left:15px}
-nav a:hover{color:#d4af37}
-.hero{
-height:100vh;
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+}
+
+nav{
+background:#000;
+padding:20px 8%;
 display:flex;
+justify-content:space-between;
 align-items:center;
-justify-content:center;
-text-align:center;
-background:
-linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
-url('images/2024-03-05 20.07.47.jpg');
-background-size:cover;
-background-position:center;
-padding:20px;
 }
-.hero h1{font-size:4rem;color:#d4af37}
-.hero p{max-width:800px;margin:20px auto}
-.btn{
-display:inline-block;
-padding:15px 30px;
-background:#d4af37;
-color:#000;
+
+.logo{
+color:#d4af37;
+font-size:1.6rem;
+font-weight:700;
+}
+
+nav a{
+color:white;
 text-decoration:none;
-border-radius:40px;
-font-weight:bold;
+margin-left:20px;
 }
 
-section{padding:80px 8%}
-h2{text-align:center;color:#d4af37;margin-bottom:35px}
-
-.about{
-max-width:1000px;
-margin:auto;
+.hero{
+padding:80px 20px;
 text-align:center;
 }
 
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
+.hero h1{
+font-size:3rem;
+color:#d4af37;
+margin-bottom:15px;
 }
 
-.card{
-background:#181818;
-padding:25px;
-border-radius:15px;
+.hero p{
+max-width:800px;
+margin:auto;
+line-height:1.8;
+}
+
+.section-title{
+text-align:center;
+color:#d4af37;
+margin:60px 0 30px;
+font-size:2rem;
 }
 
 .gallery{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+grid-template-columns:
+repeat(auto-fit,minmax(300px,1fr));
+
 gap:20px;
+padding:0 8% 60px;
 }
 
 .gallery img{
 width:100%;
-height:260px;
+height:300px;
 object-fit:cover;
 border-radius:15px;
 }
 
-form{
-max-width:900px;
-margin:auto;
-display:grid;
-gap:15px;
-}
-
-input,select,textarea{
-padding:15px;
-border:1px solid #333;
-background:#1a1a1a;
-color:#fff;
-border-radius:10px;
-}
-
-button{
-padding:18px;
-background:#d4af37;
-color:#000;
-border:none;
-font-weight:bold;
-border-radius:40px;
-cursor:pointer;
-}
-
-.contact{
-text-align:center;
-}
-
-.email{
-display:inline-block;
-margin-top:20px;
-padding:15px 25px;
-background:#d4af37;
-color:#000;
-text-decoration:none;
-border-radius:40px;
-font-weight:bold;
-}
-
 footer{
-background:#000;
+background:black;
 padding:30px;
 text-align:center;
+margin-top:50px;
 }
 
-@media(max-width:768px){
-.hero h1{font-size:2.5rem}
-}
 </style>
+
 </head>
 
 <body>
 
 <nav>
-<div class="logo">JUST FOODS LLC</div>
-<div>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#gallery">Gallery</a>
-<a href="#quote">Quote</a>
-<a href="#contact">Contact</a>
+
+<div class="logo">
+JUST FOODS LLC
 </div>
+
+<div>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+</div>
+
 </nav>
 
-<section class="hero">
-<div>
-<h1>JUST FOODS LLC</h1>
+<div class="hero">
+
+<h1>
+
+Culinary Portfolio
+
+</h1>
+
 <p>
-Chef-driven catering, private dining, weddings,
-banquets, corporate events and culinary consulting
-throughout Wisconsin.
+
+A collection of catering, private dining,
+banquet, pastry, dessert, and chef-crafted culinary work.
+
 </p>
-<a href="#quote" class="btn">Book Your Event</a>
+
 </div>
-</section>
 
 <section id="about">
-<h2>About Us</h2>
+
+<h2 class="section-title">About JUST FOODS LLC</h2>
+
 <div class="about">
+
 <p>
-JUST FOODS LLC combines over 15 years of professional culinary
-experience with customized menus, event execution, catering,
-private dining, and culinary consulting services throughout Wisconsin.
+
+JUST FOODS LLC provides chef-driven catering, private dining,
+corporate events, weddings, banquets, and culinary consulting
+throughout Wisconsin.
+
+With more than 15 years of professional culinary experience,
+our goal is simple: create memorable food experiences with
+professional execution, quality ingredients, and customized menus.
+
 </p>
+
 </div>
+
 </section>
 
 <section id="services">
-<h2>Services</h2>
+
+<h2 class="section-title">Professional Services</h2>
 
 <div class="cards">
 
 <div class="card">
 <h3>Catering</h3>
-<p>Corporate events, graduations, parties and celebrations.</p>
+<p>Graduations, corporate events, private parties and celebrations.</p>
 </div>
 
 <div class="card">
 <h3>Private Dining</h3>
-<p>Chef-crafted dining experiences tailored to your guests.</p>
+<p>Customized chef experiences designed around your guests.</p>
 </div>
 
 <div class="card">
 <h3>Weddings & Banquets</h3>
-<p>Professional event service for weddings and receptions.</p>
+<p>Professional culinary service for receptions and special events.</p>
 </div>
 
 <div class="card">
-<h3>Consulting</h3>
-<p>Menu development, food costing and kitchen support.</p>
+<h3>Culinary Consulting</h3>
+<p>Menu development, food costing, systems and operational support.</p>
 </div>
 
 </div>
 
 </section>
 
-<section id="gallery">
-<h2>Featured Culinary Portfolio</h2>
+<section id="portfolio">
+
+<h2 class="section-title">Featured Culinary Work</h2>
 
 <div class="gallery">
 
-<img src="images/2024-03-05 20.07.47.jpg">
-<img src="images/20260514_141237.jpg">
-<img src="images/20260729_185102.jpg">
-<img src="images/20251229_172317.jpg">
-<img src="images/2024-06-17 19.13.07.jpg">
-<img src="images/2024-06-17 19.13.10.jpg">
-<img src="images/2025-01-12 15.58.18.jpg">
-<img src="images/2025-02-06 19.44.34.jpg">
-<img src="images/20260310_211743.jpg">
-<img src="images/20260613_172926.jpg">
-<img src="images/2023-11-18 10.27.34.jpg">
-<img src="images/2024-01-19 10.58.00.jpg">
+<img src="images/2024-03-05 20.07.47.jpg" alt="Salmon">
+
+<img src="images/20260514_141237.jpg" alt="Charcuterie">
+
+<img src="images/20260729_185102.jpg" alt="Tomahawk">
+
+<img src="images/20251229_172317.jpg" alt="Ravioli">
+
+<img src="images/2024-06-17 19.13.07.jpg" alt="Fish">
+
+<img src="images/2024-06-17 19.13.10.jpg" alt="Steak">
 
 </div>
 
-</section>
+<p style="text-align:center;margin-top:35px;">
 
+<a href="gallery.html" class="btn">
+
+View Full Culinary Portfolio
+
+</a>
+
+</p>
+
+</section>
 <section id="quote">
 
-<h2>Book Your Event</h2>
+<h2 class="section-title">Book Your Event</h2>
 
-<form action="mailto:justfoodsa.m@outlook.com" method="post" enctype="text/plain">
+<form action="mailto:justfoodsa.m@outlook.com"
+method="post"
+enctype="text/plain">
 
-<input type="text" name="Client Name" placeholder="Full Name" required>
+<input type="text"
+name="Client Name"
+placeholder="Full Name"
+required>
 
-<input type="email" name="Email Address" placeholder="Email Address" required>
+<input type="email"
+name="Email Address"
+placeholder="Email Address"
+required>
 
-<input type="tel" name="Phone Number" placeholder="Phone Number" required>
+<input type="tel"
+name="Phone Number"
+placeholder="Phone Number">
 
-<select name="Event Type" required>
+<select name="Event Type">
+
 <option value="">Select Event Type</option>
+
 <option>Wedding</option>
 <option>Corporate Event</option>
-<option>Private Chef Dinner</option>
+<option>Private Chef Experience</option>
 <option>Graduation Party</option>
 <option>Birthday Celebration</option>
-<option>Anniversary</option>
 <option>Holiday Party</option>
 <option>Fundraiser</option>
 <option>Banquet</option>
 <option>Cocktail Reception</option>
-<option>Other</option>
+
 </select>
 
-<input type="date" name="Event Date">
+<input type="date"
+name="Event Date">
 
-<input type="time" name="Event Time">
+<input type="time"
+name="Event Time">
 
-<input type="text" name="Venue Name" placeholder="Venue Name">
+<input type="text"
+name="Venue"
+placeholder="Venue Name">
 
-<input type="text" name="City" placeholder="City / Location">
+<input type="text"
+name="Location"
+placeholder="City / Location">
 
-<input type="number" name="Guest Count" placeholder="Estimated Number of Guests">
+<input type="number"
+name="Guest Count"
+placeholder="Estimated Number of Guests">
 
-<select name="Service Style">
-<option value="">Service Style</option>
-<option>Plated Dinner</option>
-<option>Buffet</option>
-<option>Family Style</option>
-<option>Cocktail Reception</option>
-<option>Food Stations</option>
-<option>Drop-Off Catering</option>
-<option>Private Chef Experience</option>
-<option>Brunch Service</option>
-</select>
-
-<select name="Bar Service Needed">
-<option value="">Bar Service Needed?</option>
-<option>Yes</option>
-<option>No</option>
-<option>Unsure</option>
-</select>
-
-<select name="Budget Range">
-<option value="">Estimated Budget Range</option>
-<option>$500 - $1,000</option>
-<option>$1,000 - $2,500</option>
-<option>$2,500 - $5,000</option>
-<option>$5,000 - $10,000</option>
-<option>$10,000+</option>
-</select>
-
-<textarea rows="4" name="Menu Preferences" placeholder="Menu Preferences"></textarea>
-
-<textarea rows="3" name="Dietary Restrictions" placeholder="Dietary Restrictions"></textarea>
-
-<textarea rows="7" name="Event Details" placeholder="Describe your event, vision, venue setup, timeline and special requests"></textarea>
+<textarea
+rows="6"
+placeholder="Describe your event, menu ideas, service needs, venue setup, allergies, dietary restrictions, timeline, and any other details.">
+</textarea>
 
 <button type="submit">
+
 Request My Quote
+
 </button>
 
 </form>
@@ -294,11 +288,15 @@ Request My Quote
 <h2>Contact</h2>
 
 <p>
-For catering, private dining, consultations and events:
+For catering, private dining,
+consulting, and event inquiries:
 </p>
 
-<a href="mailto:justfoodsa.m@outlook.com" class="email">
+<a href="mailto:justfoodsa.m@outlook.com"
+class="email">
+
 justfoodsa.m@outlook.com
+
 </a>
 
 </section>
@@ -308,10 +306,16 @@ justfoodsa.m@outlook.com
 <h3>JUST FOODS LLC</h3>
 
 <p>
-Catering • Private Dining • Weddings • Corporate Events • Culinary Consulting
+
+Catering • Private Dining • Weddings • Corporate Events
+
 </p>
 
-<p>Serving Wisconsin</p>
+<p>
+
+Serving Wisconsin
+
+</p>
 
 </footer>
 
